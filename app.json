@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "EmployeeAttendanceDashboard",
+    "slug": "employee-attendance-dashboard",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.company.employeeattendancedashboard"
+    },
+    "web": {},
+    "plugins": [
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "a88f077d-7475-4b4c-8ea0-7de410cb6aae"
+      }
+    }
+  }
+}
